@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/RAS-UADY-Lab/RAS-UADY-Lab/5a9e8e19b7e7faf92b99752a6f4c10b2f062d794/LogoExtendidoColores.svg" alt="IEEE Logo" width="750" height="auto" />
+  <img src="https://raw.githubusercontent.com/RAS-UADY-Lab/.github/036c292286337254734d9b8194491c18d53bf1a3/profile/RASLogoExtendido.svg" alt="IEEE Logo" width="750" height="auto" />
   
   # RAS UADY Development Team 🐆
   
