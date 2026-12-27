@@ -1,59 +1,54 @@
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/RAS-UADY-Lab/.github/036c292286337254734d9b8194491c18d53bf1a3/profile/RASLogoExtendido.svg" alt="IEEE Logo" width="750" height="auto" />
-  
-  # RAS UADY Development Team 🐆
-  
-  **Innovación • Robótica • Automatización**
-  
-  [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/ras.uady/)
-  [![Linktree](https://img.shields.io/badge/linktree-1de9b6?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/RAS.UADY)
-  [![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://edward5126.github.io/RAS-FIUADY/index.html)
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/RAS-UADY-Lab/.github/main/profile/banner-movil.svg">
+  <img src="https://raw.githubusercontent.com/RAS-UADY-Lab/.github/main/profile/banner.svg" alt="IEEE RAS UADY: Sociedad de Robótica y Automatización" width="100%">
+</picture>
+
+### Equipo de Desarrollo · RAS-UADY-Lab
+
+*Innovación, Diseño y Futuro*
+
+[Sitio web](https://www.rasuady.com) · [Enlaces](https://www.rasuady.com/enlaces) · [Instagram](https://www.instagram.com/ras.uady/)
 
 </div>
 
----
+Equipo de desarrollo e ingeniería del **Capítulo Estudiantil IEEE RAS** de la **Universidad Autónoma de Yucatán**. Desde la Facultad de Ingeniería desarrollamos soluciones que van del bajo nivel hasta la nube.
 
-### 👨‍💻 Sobre Nosotros
+## Proyecto destacado
 
-Somos el equipo de desarrollo e ingeniería del **Capítulo Estudiantil IEEE RAS** de la **Universidad Autónoma de Yucatán (UADY)**.
+### [Nodum](https://www.rasuady.com/nodum) · próximamente
 
-Nuestro objetivo es impulsar el desarrollo tecnológico en la región a través de proyectos, talleres educativos y competencias de robótica. Transformamos la teoría en soluciones reales desde la **Facultad de Ingeniería (FIUADY)**.
+Plataforma de campus digital creada por el capítulo para estudiantes.
 
----
+- **Directorio espacial:** mapa de laboratorios, cubículos y auditorios.
+- **Mercado estudiantil:** materiales, componentes electrónicos e impresión 3D.
+- **Acervo oficial:** reglamentos, formatos y protocolos de seguridad.
 
-### 🛠️ Arsenal Tecnológico
+## Áreas de enfoque
 
-Desarrollamos soluciones integrales que van desde el bajo nivel hasta la nube.
+- **Robótica móvil:** algoritmos de navegación, seguidores de línea y robots de competencia.
+- **Automatización industrial:** programación de PLCs (Siemens S7), integración HMI y control de procesos.
+- **Sistemas embebidos:** IoT con ESP32, adquisición de datos y FPGAs.
+- **Manufactura digital:** diseño CAD/CAM y maquinado CNC.
 
-#### 💻 Software & Firmware
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![VHDL](https://img.shields.io/badge/VHDL-FPGA-orange?style=for-the-badge)
+## Stack tecnológico
 
-#### 🌐 Web Development
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+**Software y firmware**<br>
+`C++` `Python` `Arduino` `ESP-IDF` `VHDL`
 
-#### ⚙️ Automatización & Diseño
-![Siemens](https://img.shields.io/badge/TIA_Portal-PLC-009999?style=for-the-badge&logo=siemens&logoColor=white)
-![Fusion 360](https://img.shields.io/badge/Fusion%20360-0696D7?style=for-the-badge&logo=autodesk&logoColor=white)
-![G-Code](https://img.shields.io/badge/CNC-G--Code-grey?style=for-the-badge)
+**Desarrollo web**<br>
+`HTML5` `CSS3` `JavaScript` `TypeScript` `React`
 
----
+**Automatización y diseño**<br>
+`TIA Portal` `Fusion 360` `SolidWorks` `G-Code`
 
-### 🚀 Áreas de Enfoque
+## Construye con nosotros
 
-- **Robótica Móvil:** Algoritmos de navegación, seguidores de línea y robots de competencia.
-- **Automatización Industrial:** Programación de PLCs (Siemens S7), integración HMI y control de procesos.
-- **Sistemas Embebidos:** IoT con ESP32, adquisición de datos y FPGAs.
-- **Manufactura Digital:** Diseño CAD/CAM y maquinado CNC.
+<a href="https://chat.whatsapp.com/IHxdv3anQp46EeUKX2WuW1"><img src="https://raw.githubusercontent.com/RAS-UADY-Lab/.github/main/profile/btn-unirme.svg" alt="Unirme a la comunidad" width="240"></a>
 
 ---
 
 <div align="center">
-  <p><i>"Innovación, Diseño y Futuro"</i></p>
-  <img src="https://komarev.com/ghpvc/?username=RAS-UADY&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+<sub>IEEE RAS UADY · Facultad de Ingeniería · Mérida, Yucatán · <a href="https://www.rasuady.com/contacto">Contacto</a></sub>
 </div>
